@@ -1,0 +1,5 @@
+{
+  "name": "AI App Builder",
+  "description": "A web platform to create applications through a conversation with an AI. Describe your project, and the AI will generate the code, which you can preview live.",
+  "requestFramePermissions": []
+}
